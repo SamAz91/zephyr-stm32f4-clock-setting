@@ -1,0 +1,45 @@
+# --------------------
+# Zephyr Project Ignore
+# --------------------
+
+# Build output folders
+build/
+out/
+bin/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Zephyr generated files
+zephyr/
+modules/
+*.elf
+*.hex
+*.bin
+*.map
+
+# Temporary editor/project files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Backup files
+*~
+*.bak
+*.old
+
+# Python virtual environments (if using)
+venv/
+.env/
